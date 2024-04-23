@@ -1,0 +1,1 @@
+Video showing the before and after of the MongoDB AND a user using the website to create a new account.
