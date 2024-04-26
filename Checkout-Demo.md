@@ -5,7 +5,8 @@ creating the account, we see the the number users in the database created which 
 ![Screenshot 2024-04-25 212704](https://github.com/xaIex/Project2/assets/141204055/5290515d-8198-423b-9d30-4f03bc928ddc)
 
 After creating the account with the email being 'xcastillo20031231231@gmail.com', we see all the information is stored in the database, the amount of users is increased which is now 35
-![Screenshot 2024-04-25 212919](https://github.com/xaIex/Project2/assets/141204055/08084e2b-7db1-4e51-96be-4998e112675e)
+![Screenshot 2024-04-25 214330](https://github.com/xaIex/Project2/assets/141204055/3c0d62a1-3933-4145-ba95-7f736888964f)
+
 
 We will now login, the session is empty but after logging in the session has our user info 
 ![Screenshot 2024-04-25 213125](https://github.com/xaIex/Project2/assets/141204055/d15d368c-58b1-47a6-acb0-e571cda64a6b)
