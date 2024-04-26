@@ -21,7 +21,7 @@ This HTML document serves as the main webpage for Alex Studios, focusing on show
 
 The webpage consists of a header section with a navigation bar providing links to home, shop, and account pages, along with a shopping bag icon for accessing the cart. The main content showcases a product card featuring an image, title, price, and description, with buttons for selecting product sizes and an “Add to Cart” button for adding items to the shopping cart.
 
-#Routes folder
+# Routes folder
 
 ## cartRoutes.js
 
