@@ -1,1 +1,2 @@
 Video showing the shopping cart demo where the user goes to different product pages, adds them to a cart and at different times during shopping views the cart which shows a listing of all of the current items in the cart (view cart)
+# [Youtube Video on Shopping + View Cart](https://youtu.be/6oFA9PE917E)
