@@ -9,7 +9,7 @@ It was noted that we shouldn't store the session in the mongodb database here wa
 //const MongoDBStore = require("connect-mongodb-session")(session);
 // Set up MongoDB session store
 /* this  code displays the session in the database, removing it does not affect the functionalities 
-//of the sessions / website, all it is doing is just displaying the session in the database
+of the sessions / website, all it is doing is just displaying the session in the database
 const store = new MongoDBStore({
     uri: process.env.MONGODB_URI,
     collection: 'sessions'
