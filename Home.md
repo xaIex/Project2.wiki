@@ -1,6 +1,6 @@
 # Welcome to the alex studios!
 
-[weblink](https://csweb01.csueastbay.edu/~qs7797/project2.1/mainShop/public/home.html)
+[weblink](https://project2-7sc7mkjo5q-wl.a.run.app/)
 
 https://csweb01.csueastbay.edu/~qs7797/project2.1/mainShop/
 
