@@ -25,8 +25,10 @@ app.use(session({
 }));
 ```
  however, by removing it does not change any functionalities. The website, sessions, storing orders will all work perfectly fine but it will longer show up in the database session as shown here: 
-the google cloud run deployment will not include the code above, everything works as intended with sessions 
+
 ![Capture321](https://github.com/xaIex/Project2/assets/141204055/9e034ea9-9549-4c47-befa-65b027d538f2)
+
+the google cloud run deployment will not include the code above, everything works as intended with sessions 
 
 
 
