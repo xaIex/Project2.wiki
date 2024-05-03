@@ -1,0 +1,31 @@
+.https://youtu.be/hpkDvZtat9Y
+Not deploying to google cloud run
+
+
+The website on the server has trouble on account creation and shopping cart viewing. The links are not working however the code and the demos shows that it works fine locally. And overall had issues deploying to google cloud run.
+
+It was noted that we shouldn't store the session in the mongodb database here was the code responsible for it:
+
+//const MongoDBStore = require("connect-mongodb-session")(session);
+// Set up MongoDB session store
+/* this  code displays the session in the database, removing it
+const store = new MongoDBStore({
+    uri: process.env.MONGODB_URI,
+    collection: 'sessions'
+});*/
+app.use(session({
+    secret:process.env.SESSION_SECRET,
+    saveUninitialized: false, // reducing memory set to false
+    resave: false,
+    //store: store,
+    cookie: {// determines how long a cookie lives, a user is logged in max 24 hrs
+        maxAge: 60000 * 60 * 60 * 24
+    }
+}));
+
+ however, by removing it does not change any functionalities. The website, sessions, storing orders will all work perfectly fine but it will longer show up in the database session as shown here:
+
+![Capture321](https://github.com/xaIex/Project2/assets/141204055/9e034ea9-9549-4c47-befa-65b027d538f2)
+
+
+
